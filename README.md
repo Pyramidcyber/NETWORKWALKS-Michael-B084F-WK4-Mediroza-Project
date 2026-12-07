@@ -2,7 +2,11 @@
 
 ## Overview
 
-This project takes an organisation's database backup and turns selected records into clear, readable Excel reports.
+This project takes an organisation(Mediroza General Hospital) and performs a fully authorized black box testing on its website.This project completes the 4 defined milestones:
+ 1. Reconnaissance 
+ 2. Cracking the encrypted patient pdf file
+ 3. Deep Reconnaissance
+ 4. 
 
 ## What the project covers
 
