@@ -6,9 +6,10 @@ This project takes an organisation(Mediroza General Hospital) and performs a ful
  1. Reconnaissance 
  2. Cracking the encrypted patient pdf file
  3. Deep Reconnaissance
- 4. 
+ 4. Prepare the Penetration test report.
 
 ## What the project covers
+During Reconnaissance 
 
 - Reading a SQL database backup file
 - Presenting the staff records as a table showing name, job title, department and monthly salary
