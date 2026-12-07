@@ -24,7 +24,7 @@
 This project involved performing a penetration test on a hospital website to identify possible security weaknesses.
 The main aim was to find out whether unauthorized users could access protected information through weaknesses in the website.
 
-### Read 'WK4-Project-FINAL-Report.docx' to find more details about this Lab
+### Read 'WK4-Project-FINAL-Report.' to find more details about this Lab
 
 
 ## OBJECTIVES & TOOLS
