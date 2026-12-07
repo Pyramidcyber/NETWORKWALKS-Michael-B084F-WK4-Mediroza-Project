@@ -1,10 +1,10 @@
-# NETWORKWALKS-Michael-B084F-WK4-
-Details about my lab setup
+# NETWORKWALKS-Michael-B084F-WK4- PENETRATION TESTING 
 <div align="center">
 
-# Reconnaissance and Footprinting
+# Project - Web Application Penetration Testing
+# Target is Confidential
 
-**Week 2 Project — NetworkWalks B084F**
+**Week 4 Project — NetworkWalks B084F**
 
 
 
@@ -21,25 +21,23 @@ Details about my lab setup
 ---
 ## Project Overview
 
-This is the project details of my Week 2 cybersecurity project for footprinting on NetworkWalks.com .
+This project involved performing a penetration test on a hospital website to identify possible security weaknesses.
+The main aim was to find out whether unauthorized users could access protected information through weaknesses in the website.
 
-The project was completed using 6 tools at kali linux for gathering information about networkwalks.com to find potential exploits or vulnerabilities.
-
-### Read 'WK2-Project-FINAL-Report.docx' to find more details about this Lab
+### Read 'WK4-Project-FINAL-Report.docx' to find more details about this Lab
 
 
 ## OBJECTIVES & TOOLS
 
-The main objectives of this project is to:
+The main objectives were:
 
-- Use 'whois' to 	Find domain registration details (owner, dates, name servers).
-- Use 'whatweb'	to find fingerprint of web technologies (server, CMS, plugins, IP).
-- Use nslookup	to resolve the domain name to its IP address using DNS.
-- Use curl -I	to read the HTTP response headers of the website.
-- Use wafw00f	to detect whether a Web Application Firewall protects the site.
-- Use dnsrecon	to enumerate all DNS records (NS, MX, SPF, TXT, SRV).
-- Windows CMD	for Local IP and MAC address identification
-
+1. To identify hidden directories on the website.
+2. To test the security of the login system.
+3. To identify possible SQL injection vulnerabilities.
+4. To test the strength of password-protected PDF files.
+5. To examine file metadata for exposed information.
+6. To check whether database backups were publicly accessible.
+7. To suggest ways of improving website security.
 
 
 
@@ -49,11 +47,11 @@ The main objectives of this project is to:
 
 Cybersecurity Intern — NetworkWalks  
 Batch: **B084F**
-LinkedIn:https://lnkd.in/p/d_-wq_iq
+LinkedIn:https://lnkd.in/p/e26vWGkf
 
 ---
 
 ##  Project Overview
 
-**Program Name:** Cybersecurity at NetworkWalks | **Week:** 02 | **Project:** FOOTPRINTING | **Repository:** GitHub
+**Program Name:** Cybersecurity at NetworkWalks | **Week:** 04 | **Project:** Penetration Testing | **Repository:** GitHub
 
